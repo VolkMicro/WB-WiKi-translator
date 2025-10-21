@@ -1,0 +1,36 @@
+{
+  "wiki": {
+    "api_url": "http://wiki.test.local/wiki/api.php",
+    "user": "user",
+    "password": "CHANGE_ME"
+  },
+  "openai": {
+    "api_key": "sk-CHANGE_ME",
+    "model": "gpt-4o"
+  },
+  "options": {
+    "sleep_seconds": 2,
+    "target_suffix": "/en",
+    "skip_existing": true,
+    "dry_run": false,
+    "source_language": "Russian",
+    "target_language": "English",
+    "category": "Documentation",
+    "category_limit": 25,
+    "include_subcategories": false,
+    "source_namespace": 0,
+    "pages": [],
+    "page_urls": [],
+    "edit_summary": "Auto translated via OpenAI",
+    "add_languages_tag": false,
+    "languages_tag_summary": "Add <languages/> tag for translation navigation",
+    "ensure_translate_tags": false,
+    "translate_tag_summary": "Wrap content in <translate> for automated translations",
+    "mark_for_translation": false,
+    "mark_translation_summary": "Mark page for translation (automated)",
+    "login_return_url": "http://wiki.test.local/wiki/Main_Page",
+    "wiki_max_retries": 3,
+    "wiki_retry_backoff": 1.5,
+    "wiki_request_timeout": 20
+  }
+}
