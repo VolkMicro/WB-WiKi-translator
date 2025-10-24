@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import time
 from typing import Iterable, List
 
@@ -104,3 +105,19 @@ def translate_text(
                 time.sleep(sleep_for)
 
     return "".join(translated_chunks)
+=======
+from openai import OpenAI
+
+def translate_text(client: OpenAI, text: str) -> str:
+    if not text.strip():
+        return ""
+    response = client.chat.completions.create(
+        model="gpt-4o",
+        messages=[
+            {"role": "system", "content": "Translate from Russian to English preserving wiki markup."},
+            {"role": "user", "content": text}
+        ],
+        temperature=0.2
+    )
+    return response.choices[0].message.content.strip()
+>>>>>>> ecb36f6bdcb33cfd5c406aeb8dd23abdf2b632a6
